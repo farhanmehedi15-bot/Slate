@@ -1,0 +1,11 @@
+[package]
+name = "slate"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = ["glow", "default_fonts"] }
+rfd = "0.15"
+[profile.release]
+strip = true
+lto = "fat"
+codegen-units = 1
